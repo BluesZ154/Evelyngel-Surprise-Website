@@ -1,0 +1,68 @@
+.chapter-effects {
+   position: fixed;
+   inset: 0;
+   pointer-events: none;
+   overflow: hidden;
+   z-index: 999;
+}
+
+.chapter-burst-star {
+   position: absolute;
+   color: #ffe6a6;
+   font-size: 16px;
+   text-shadow: 0 0 10px #ffcb78;
+   animation: chapterBurst 700ms ease-out forwards;
+}
+
+@keyframes chapterBurst {
+   from {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+   }
+   to {
+      opacity: 0;
+      transform: translate(var(--dx), var(--dy)) scale(0);
+   }
+}
+
+.chapter-fx-card {
+   animation: chapterReveal 650ms ease-out both;
+}
+
+@keyframes chapterReveal {
+   from {
+      opacity: 0;
+      translate: 0 20px;
+      scale: 0.97;
+   }
+   to {
+      opacity: 1;
+      translate: 0 0;
+      scale: 1;
+   }
+}
+
+.chapter-fx-card button {
+   transition: filter 180ms ease, scale 180ms ease;
+}
+
+.chapter-fx-card button:active {
+   scale: 0.94;
+   filter: brightness(1.35);
+}
+
+@media (hover: hover) {
+   .chapter-fx-card button:hover {
+      filter: brightness(1.2) drop-shadow(0 0 8px #c4a4ff);
+   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   .chapter-effects {
+      display: none;
+   }
+
+   .chapter-fx-card {
+      animation: none;
+   }
+}

@@ -1,0 +1,1734 @@
+.birthday-page {
+   min-height: 100vh;
+   width: 100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding: 30px 20px;
+   position: relative;
+   z-index: 2;
+}
+
+.birthday-intro-card {
+   width: min(100%, 520px);
+   min-height: 590px;
+   position: relative;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   overflow: hidden;
+   border-radius: 45% 45% 28px 28px / 18% 18% 28px 28px;
+   border: 1px solid rgba(193, 158, 255, 0.45);
+   background:
+      radial-gradient(
+         circle at 50% 20%,
+         rgba(112, 70, 190, 0.3),
+         transparent 45%
+      ),
+      linear-gradient(
+         160deg,
+         rgba(24, 16, 67, 0.96),
+         rgba(13, 10, 48, 0.98)
+      );
+   box-shadow:
+      0 0 35px rgba(135, 91, 255, 0.18),
+      inset 0 0 35px rgba(143, 104, 255, 0.08);
+}
+
+.birthday-intro-card::before {
+   content: "";
+   position: absolute;
+   inset: 14px;
+   border: 1px solid rgba(190, 160, 255, 0.2);
+   border-radius: inherit;
+   pointer-events: none;
+}
+
+.birthday-intro-content {
+   width: 100%;
+   padding: 50px 30px;
+   text-align: center;
+   position: relative;
+   z-index: 2;
+}
+
+.birthday-eyebrow {
+   font-size: 10px;
+   letter-spacing: 4px;
+   color: #c4a9ff;
+   margin-bottom: 28px;
+}
+
+.birthday-intro-content h1 {
+   font-family: Georgia, serif;
+   font-size: clamp(32px, 5vw, 43px);
+   line-height: 1.3;
+   font-weight: 400;
+   color: #f5eaff;
+}
+
+.birthday-intro-content h1 span {
+   display: block;
+   font-style: italic;
+   color: #d8baff;
+   margin-top: 5px;
+}
+
+.birthday-divider {
+   margin: 35px 0;
+   color: #d9aaff;
+   font-size: 17px;
+   letter-spacing: 3px;
+}
+
+.birthday-subtitle {
+   color: #c6b9e8;
+   font-size: 15px;
+   margin-bottom: 45px;
+}
+
+.birthday-button {
+   padding: 14px 48px;
+   border-radius: 50px;
+   border: 1px solid rgba(218, 183, 255, 0.8);
+   color: #fff;
+   font-size: 15px;
+   background: linear-gradient(
+      120deg,
+      rgba(116, 74, 207, 0.85),
+      rgba(168, 104, 226, 0.8)
+   );
+   box-shadow:
+      0 0 18px rgba(174, 116, 255, 0.5),
+      inset 0 0 12px rgba(255, 255, 255, 0.12);
+   cursor: pointer;
+   transition: 0.3s ease;
+}
+
+.birthday-button:hover {
+   transform: translateY(-3px);
+   box-shadow: 0 0 28px rgba(190, 130, 255, 0.8);
+}
+
+.birthday-button span {
+   margin-left: 5px;
+}
+
+.birthday-planet {
+   position: absolute;
+   border-radius: 50%;
+   pointer-events: none;
+}
+
+.planet-one {
+   width: 48px;
+   height: 48px;
+   top: 90px;
+   left: 35px;
+   background: linear-gradient(135deg, #f6c78c, #a77bce);
+   box-shadow: 0 0 20px rgba(210, 165, 255, 0.5);
+}
+
+.planet-two {
+   width: 35px;
+   height: 35px;
+   right: 35px;
+   top: 180px;
+   background: linear-gradient(135deg, #a8a4ff, #5744a5);
+   box-shadow: 0 0 18px rgba(145, 125, 255, 0.5);
+}
+
+.birthday-stars {
+   position: absolute;
+   top: 125px;
+   right: 50%;
+   transform: translateX(50%);
+   color: #ffe0a6;
+   font-size: 35px;
+   text-shadow: 0 0 20px #d4aaff;
+   animation: birthdayTwinkle 2s ease-in-out infinite alternate;
+}
+
+@keyframes birthdayTwinkle {
+   from {
+      opacity: 0.5;
+      transform: translateX(50%) scale(0.85);
+   }
+
+   to {
+      opacity: 1;
+      transform: translateX(50%) scale(1.15);
+   }
+}
+
+@media (max-width: 600px) {
+   .birthday-intro-card {
+      min-height: 520px;
+   }
+
+   .birthday-intro-content {
+      padding: 40px 22px;
+   }
+}
+
+.wish-card {
+   background:
+      radial-gradient(
+         ellipse at 50% 75%,
+         rgba(192, 116, 255, 0.28),
+         transparent 48%
+      ),
+      radial-gradient(
+         circle at 50% 12%,
+         rgba(105, 90, 220, 0.3),
+         transparent 38%
+      ),
+      linear-gradient(160deg, #20164e, #100d32);
+}
+
+.wish-card .birthday-stars {
+   top: 20%;
+   color: #ffe0a6;
+   font-size: 46px;
+}
+
+.wish-content h1 {
+   font-size: clamp(40px, 7vw, 64px);
+}
+
+.wish-content h1 span {
+   display: inline;
+}
+
+.wish-content .birthday-subtitle {
+   max-width: 320px;
+   margin: 0 auto 32px;
+   line-height: 1.7;
+}
+
+.candle-card {
+   background:
+      radial-gradient(ellipse at 50% 65%, #513481 0%, transparent 55%),
+      linear-gradient(160deg, #20164e, #100d32);
+}
+
+.candle-content {
+   position: relative;
+   z-index: 2;
+   width: 100%;
+   padding: 48px 24px;
+   text-align: center;
+}
+
+.candle-content h1 {
+   font: 400 clamp(28px, 5vw, 42px) Georgia, serif;
+   color: #f5eaff;
+   margin-bottom: 12px;
+}
+
+.candle-content .birthday-subtitle {
+   margin-bottom: 12px;
+   line-height: 1.6;
+}
+
+.cake-scene {
+   position: relative;
+   width: min(260px, 100%);
+   height: 250px;
+   margin: 20px auto 28px;
+   isolation: isolate;
+}
+
+.cake-candle {
+   position: absolute;
+   z-index: 3;
+   bottom: 145px;
+   left: calc(50% - 9px);
+   width: 18px;
+   height: 55px;
+   border-radius: 6px 6px 2px 2px;
+   background: repeating-linear-gradient(
+      145deg, #f1d8ff 0 7px, #9664d9 7px 14px
+   );
+   box-shadow: inset -3px 0 5px #6944a8;
+}
+
+.cake-flame {
+   position: absolute;
+   bottom: 100%;
+   left: 2px;
+   width: 14px;
+   height: 26px;
+   border-radius: 50% 50% 45% 45%;
+   background: radial-gradient(ellipse at 50% 75%, #fff9d5, #ffce75 45%, #f77b48);
+   box-shadow: 0 0 22px 7px #ffb65c80;
+   transform-origin: bottom center;
+   animation: flameFlicker 0.8s ease-in-out infinite alternate;
+}
+
+.cake-top {
+   position: absolute;
+   z-index: 2;
+   bottom: 125px;
+   left: 10%;
+   width: 80%;
+   height: 34px;
+   display: flex;
+   align-items: center;
+   justify-content: space-evenly;
+   border-radius: 50%;
+   background: #f1d8ff;
+   color: #d69c52;
+   font-size: 24px;
+   box-shadow: inset 0 -5px 8px #c39be8;
+}
+
+.cake-body {
+   position: absolute;
+   z-index: 1;
+   bottom: 38px;
+   left: 10%;
+   width: 80%;
+   height: 105px;
+   overflow: hidden;
+   border-radius: 0 0 35% 35% / 0 0 15% 15%;
+   background: linear-gradient(90deg, #a878cf, #e8bdf1 48%, #a878cf);
+}
+
+.cake-icing {
+   height: 30px;
+   background: #c797ef;
+   border-radius: 0 0 45% 30%;
+   box-shadow: 0 5px 0 #b17fdb;
+}
+
+.cake-decoration {
+   display: block;
+   margin-top: 18px;
+   color: #fff0bd;
+   font-size: 23px;
+}
+
+.cake-plate {
+   position: absolute;
+   bottom: 17px;
+   left: 2%;
+   width: 96%;
+   height: 35px;
+   border-radius: 50%;
+   background: linear-gradient(#e2c6ff, #6945a6);
+   box-shadow: 0 0 22px #ba8cff88;
+}
+
+.cake-smoke {
+   display: none;
+   position: absolute;
+   bottom: 100%;
+   left: 4px;
+   width: 12px;
+   height: 28px;
+   border-radius: 50%;
+   background: #e6d7ff;
+   filter: blur(5px);
+   animation: smokeRise 1.8s ease-out infinite;
+}
+
+.is-blown .cake-flame {
+   display: none;
+}
+
+.is-blown .cake-smoke {
+   display: block;
+}
+
+@keyframes flameFlicker {
+   from { transform: rotate(-5deg) scaleY(0.95); }
+   to { transform: rotate(5deg) scaleY(1.08); }
+}
+
+@keyframes smokeRise {
+   from { transform: translateY(0) scale(0.5); opacity: 0.7; }
+   to { transform: translateY(-35px) scale(1.8); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   .cake-flame, .cake-smoke {
+      animation: none;
+   }
+}
+
+.birthday-button:disabled {
+   opacity: 0.7;
+   cursor: wait;
+}
+
+.candle-fallback {
+   display: block;
+   margin: 14px auto 0;
+   padding: 6px 12px;
+   border: 0;
+   background: transparent;
+   color: #c6b9e8;
+   font-size: 13px;
+   text-decoration: underline;
+   cursor: pointer;
+}
+
+.celebration-page {
+   overflow: hidden;
+}
+
+.celebration-card {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   text-align: center;
+}
+
+.celebration-content {
+   position: relative;
+   z-index: 2;
+   width: 100%;
+   padding: 32px 20px;
+}
+
+.celebration-icon {
+   font-size: 76px;
+   color: #fde68a;
+   text-shadow: 0 0 25px #fbbf24;
+   animation: celebration-glow 2s ease-in-out infinite alternate;
+}
+
+.celebration-confetti {
+   position: absolute;
+   inset: 0;
+   overflow: hidden;
+   pointer-events: none;
+   z-index: 3;
+}
+
+.celebration-confetti span {
+   position: absolute;
+   top: -20px;
+   width: 8px;
+   height: 14px;
+   border-radius: 2px;
+   animation: confetti-fall linear infinite;
+}
+
+@keyframes confetti-fall {
+   from {
+      transform: translateY(-20px) rotate(0deg);
+   }
+
+   to {
+      transform: translateY(110vh) rotate(720deg);
+   }
+}
+
+@keyframes celebration-glow {
+   from {
+      transform: scale(1);
+      opacity: 0.8;
+   }
+
+   to {
+      transform: scale(1.15);
+      opacity: 1;
+   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   .celebration-confetti span,
+   .celebration-icon {
+      animation: none;
+   }
+}
+
+.wish-input {
+   display: block;
+   width: 100%;
+   min-height: 120px;
+   box-sizing: border-box;
+   margin: 20px 0 8px;
+   padding: 14px;
+   border: 1px solid #c4b5fd;
+   border-radius: 14px;
+   background: rgba(255, 255, 255, 0.08);
+   color: #fff;
+   font: inherit;
+   resize: vertical;
+}
+
+.wish-input::placeholder {
+   color: #c4b5fd;
+}
+
+.wish-note {
+   font-size: 12px;
+   color: #c4b5fd;
+}
+
+.wish-content .birthday-button:disabled {
+   opacity: 0.45;
+   cursor: not-allowed;
+}
+
+.celebration-page {
+   isolation: isolate;
+   overflow: hidden;
+   background:
+      radial-gradient(ellipse at 50% 35%, #59358a55, transparent 60%),
+      radial-gradient(ellipse at 15% 85%, #b85ba333, transparent 45%);
+}
+
+.celebration-page .celebration-card {
+   z-index: 2;
+   border-color: #d8b4feaa;
+   background:
+      radial-gradient(ellipse at 50% 0%, #9c68e54d, transparent 55%),
+      linear-gradient(160deg, #2b195c, #120d34 75%);
+   box-shadow:
+      0 0 35px #a477ff44,
+      0 0 85px #a477ff22,
+      inset 0 0 35px #c084fc22;
+}
+
+.celebration-content {
+   padding: 65px 30px;
+}
+
+.celebration-content h1 {
+   margin: 18px 0 0;
+   font: 400 clamp(40px, 7vw, 64px) / 1.1 Georgia, serif;
+   color: #fff3d5;
+   text-shadow: 0 0 24px #fbbf2466;
+}
+
+.celebration-content h1 span {
+   display: block;
+   font-style: italic;
+   color: #e3c4ff;
+   text-shadow: 0 0 24px #c084fc88;
+}
+
+.party-eyebrow {
+   color: #e9c98c;
+   font-size: 10px;
+   letter-spacing: 3px;
+}
+
+.celebration-content .birthday-subtitle {
+   max-width: 330px;
+   margin: 0 auto 30px;
+   line-height: 1.8;
+}
+
+.party-replay {
+   display: block;
+   margin: 5px auto 0;
+   padding: 8px;
+   border: 0;
+   background: transparent;
+   color: #d8c7f2;
+   font: inherit;
+   font-size: 12px;
+   cursor: pointer;
+}
+
+.party-replay:hover {
+   color: #fff;
+   text-decoration: underline;
+}
+
+.party-balloon-field {
+   position: absolute;
+   inset: 0;
+   z-index: 3;
+   overflow: hidden;
+   pointer-events: none;
+}
+
+.party-balloon-track {
+   position: absolute;
+   bottom: -180px;
+   width: var(--balloon-size);
+   height: calc(var(--balloon-size) * 1.2);
+   animation: partyBalloonRise linear infinite;
+}
+
+.party-balloon {
+   position: relative;
+   display: block;
+   width: 100%;
+   height: 100%;
+   padding: 0;
+   border: 1px solid #ffffff66;
+   border-radius: 50% 50% 46% 46%;
+   background:
+      radial-gradient(ellipse at 30% 23%, #ffffffdd, transparent 25%),
+      radial-gradient(ellipse at 65% 70%, #00000033, transparent 65%),
+      var(--balloon-color);
+   box-shadow: inset -5px -7px 12px #00000022, 0 0 18px #ffffff22;
+   cursor: pointer;
+   pointer-events: auto;
+   transition: filter 0.2s;
+}
+
+.party-balloon:hover {
+   filter: brightness(1.2);
+}
+
+.party-balloon::after {
+   content: "";
+   position: absolute;
+   top: 98%;
+   left: 50%;
+   transform: translateX(-50%);
+   border-left: 6px solid transparent;
+   border-right: 6px solid transparent;
+   border-bottom: 9px solid var(--balloon-color);
+}
+
+.party-balloon-string {
+   position: absolute;
+   top: calc(100% + 8px);
+   left: 50%;
+   width: 9px;
+   height: 48px;
+   border-left: 1px solid #e9d5ffbb;
+   border-radius: 50%;
+   pointer-events: none;
+}
+
+.party-balloon-burst {
+   position: absolute;
+   top: 20%;
+   left: 0;
+   color: #fff1b8;
+   font-size: 30px;
+   white-space: nowrap;
+   text-shadow: 0 0 15px #fbbf24;
+   animation: partyPop 0.7s ease-out forwards;
+   pointer-events: none;
+}
+
+@keyframes partyBalloonRise {
+   0% {
+      transform: translate(0, 0) rotate(-8deg);
+   }
+   25% {
+      transform: translate(14px, -30vh) rotate(7deg);
+   }
+   50% {
+      transform: translate(-8px, -60vh) rotate(-6deg);
+   }
+   75% {
+      transform: translate(12px, -90vh) rotate(6deg);
+   }
+   100% {
+      transform: translate(0, calc(-100vh - 300px)) rotate(-8deg);
+   }
+}
+
+@keyframes partyPop {
+   from {
+      opacity: 1;
+      transform: scale(0.5);
+   }
+   to {
+      opacity: 0;
+      transform: scale(2);
+   }
+}
+
+@media (max-width: 600px) {
+   .celebration-content {
+      padding: 50px 20px;
+   }
+
+   .party-balloon-track {
+      scale: 0.8;
+   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   .party-balloon-track,
+   .party-balloon-burst {
+      animation: none;
+   }
+
+   .party-balloon-track {
+      bottom: 20px;
+   }
+}
+
+.birthday-intro-page .intro-invitation {
+   box-sizing: border-box;
+   width: min(100%, 650px);
+   min-height: 590px;
+   border-radius: 50% 50% 32px 32px / 20% 20% 32px 32px;
+   border: 1px solid rgba(210, 180, 255, 0.45);
+   background:
+      radial-gradient(
+         ellipse at 50% 0%,
+         rgba(128, 77, 210, 0.38),
+         transparent 48%
+      ),
+      linear-gradient(180deg, #25184f 0%, #171137 65%, #100d2c 100%);
+   box-shadow:
+      0 0 35px rgba(153, 100, 255, 0.2),
+      inset 0 0 35px rgba(153, 100, 255, 0.1);
+}
+
+.birthday-intro-page .intro-invitation::before {
+   inset: 16px;
+   border: 1px solid rgba(210, 180, 255, 0.18);
+   border-radius: inherit;
+}
+
+.birthday-intro-page .birthday-intro-content {
+   box-sizing: border-box;
+   padding: 70px 32px 60px;
+}
+
+.birthday-intro-page .intro-emblem {
+   margin: 0 auto 28px;
+   color: #ffe19a;
+   font-size: 64px;
+   line-height: 1;
+   text-shadow: 0 0 24px rgba(255, 209, 115, 0.7);
+}
+
+.birthday-intro-page .birthday-eyebrow {
+   margin: 0 0 22px;
+   color: #e9c98c;
+   font-size: 11px;
+   letter-spacing: 3px;
+}
+
+.birthday-intro-page .birthday-intro-content h1 {
+   margin: 0;
+   font: 400 clamp(32px, 6vw, 60px) / 1.15 Georgia, serif;
+   color: #fff0cf;
+}
+
+.birthday-intro-page .birthday-intro-content h1 span {
+   display: block;
+   margin-top: 6px;
+   font-style: italic;
+   color: #e1c3ff;
+}
+
+.birthday-intro-page .intro-divider {
+   margin: 30px 0;
+   color: #dfbaff;
+   font-size: 20px;
+   letter-spacing: 4px;
+}
+
+.birthday-intro-page .birthday-subtitle {
+   margin: 0 auto 32px;
+   max-width: 380px;
+   color: #d2c4e9;
+   line-height: 1.7;
+}
+
+.birthday-intro-page .intro-continue {
+   border-color: #d8b4fe;
+   background: linear-gradient(120deg, #7045c3, #a267dc);
+   box-shadow: 0 0 20px rgba(168, 105, 255, 0.45);
+}
+
+@media (max-width: 600px) {
+   .birthday-intro-page .intro-invitation {
+      min-height: 520px;
+   }
+
+   .birthday-intro-page .birthday-intro-content {
+      padding: 60px 24px 45px;
+   }
+}
+
+.birthday-intro-page .wish-card {
+   display: block;
+}
+
+.birthday-intro-page .wish-card .birthday-stars {
+   top: 48px;
+   left: 50%;
+   right: auto;
+   font-size: 48px;
+   color: #ffe19a;
+   animation: none;
+   transform: translateX(-50%);
+   text-shadow: 0 0 24px rgba(255, 209, 115, 0.7);
+}
+
+.birthday-intro-page .wish-content {
+   box-sizing: border-box;
+   padding: 120px 32px 60px;
+}
+
+.birthday-intro-page .wish-content h1 {
+   font-size: clamp(40px, 7vw, 64px);
+}
+
+.birthday-intro-page .wish-content h1 span {
+   display: inline;
+}
+
+.birthday-intro-page .wish-input {
+   background: rgba(255, 255, 255, 0.08);
+   border-color: rgba(210, 180, 255, 0.5);
+   color: #fff;
+}
+
+.birthday-intro-page .wish-input:focus {
+   outline: 2px solid #d8b4fe;
+   outline-offset: 2px;
+}
+
+.birthday-intro-page .wish-content [role="alert"] {
+   color: #fda4af;
+   font-size: 14px;
+}
+
+@media (max-width: 600px) {
+   .birthday-intro-page .wish-content {
+      padding: 105px 24px 45px;
+   }
+
+   .birthday-intro-page .wish-card .birthday-stars {
+      top: 38px;
+      font-size: 40px;
+   }
+}
+.birthday-page .birthday-intro-card.candle-card {
+   box-sizing: border-box;
+   width: min(100%, 650px);
+   min-height: 590px;
+   border-radius: 50% 50% 32px 32px / 20% 20% 32px 32px;
+   border: 1px solid rgba(210, 180, 255, 0.45);
+   background:
+      radial-gradient(
+         ellipse at 50% 0%,
+         rgba(128, 77, 210, 0.38),
+         transparent 48%
+      ),
+      linear-gradient(180deg, #25184f 0%, #171137 65%, #100d2c 100%);
+   box-shadow:
+      0 0 35px rgba(153, 100, 255, 0.2),
+      inset 0 0 35px rgba(153, 100, 255, 0.1);
+}
+
+.birthday-page .candle-card::before {
+   inset: 16px;
+   border: 1px solid rgba(210, 180, 255, 0.18);
+   border-radius: inherit;
+}
+
+.candle-card .candle-content {
+   box-sizing: border-box;
+   padding: 70px 32px 60px;
+}
+
+.candle-card .candle-content h1 {
+   color: #fff0cf;
+   font-size: clamp(32px, 6vw, 60px);
+}
+
+.candle-card .candle-content .birthday-subtitle {
+   color: #d2c4e9;
+}
+
+.candle-card .birthday-button {
+   border-color: #d8b4fe;
+   background: linear-gradient(120deg, #7045c3, #a267dc);
+   box-shadow: 0 0 20px rgba(168, 105, 255, 0.45);
+}
+
+.candle-card .candle-fallback {
+   color: #d2c4e9;
+}
+
+@media (max-width: 600px) {
+   .birthday-page .birthday-intro-card.candle-card {
+      min-height: 520px;
+   }
+
+   .candle-card .candle-content {
+      padding: 60px 24px 45px;
+   }
+}
+
+.intro-universe-content {
+   position: relative;
+   z-index: 1;
+}
+
+.intro-universe .intro-copy {
+   width: min(100%, 620px);
+   padding: 0 20px;
+   box-sizing: border-box;
+   text-align: center;
+}
+
+.intro-universe .intro-kicker {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 12px;
+   margin: 0 0 12px;
+   color: #e8c98f;
+   font-size: 11px;
+   font-weight: 600;
+   letter-spacing: 3px;
+}
+
+.intro-universe .intro-kicker span {
+   font-size: 17px;
+   letter-spacing: 0;
+}
+
+.intro-universe .intro-copy h1 {
+   margin: 0;
+   color: #fff1d6;
+   font: 400 clamp(42px, 6vw, 76px) / 1.05 Georgia, serif;
+   text-shadow: 0 0 24px #b982ff66;
+}
+
+.intro-universe .intro-copy h1 span {
+   display: block;
+   margin-top: 4px;
+   color: #dfc1ff;
+   font-style: italic;
+}
+
+.intro-universe .intro-ornament {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 12px;
+   margin: 18px 0;
+   color: #f3d394;
+   font-size: 17px;
+}
+
+.intro-universe .intro-ornament i {
+   width: 55px;
+   height: 1px;
+   background: linear-gradient(90deg, transparent, #e8c98f);
+}
+
+.intro-universe .intro-ornament i:last-child {
+   transform: rotate(180deg);
+}
+
+.intro-universe .intro-description {
+   max-width: 440px;
+   margin: 0 auto 24px;
+   color: #e0d5f2;
+   font-size: clamp(15px, 1.6vw, 18px);
+   line-height: 1.6;
+}
+
+.intro-universe .intro-explore {
+   padding: 14px 30px;
+   border: 1px solid #d8b4fe;
+   border-radius: 50px;
+   background: linear-gradient(120deg, #7045c3, #a267dc);
+   color: #fff;
+   font: inherit;
+   cursor: pointer;
+   box-shadow: 0 0 24px #a869ff66;
+   transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.intro-universe .intro-explore:hover {
+   transform: translateY(-3px);
+   box-shadow: 0 0 34px #a869ff99;
+}
+
+.intro-universe .intro-explore:focus-visible {
+   outline: 2px solid #ffe2a5;
+   outline-offset: 4px;
+}
+
+.intro-universe .intro-hint {
+   margin: 10px 0 0;
+   color: #c6b9e8;
+   font-size: 12px;
+}
+
+@media (max-width: 600px) {
+   .intro-universe .intro-copy {
+      padding: 0 16px;
+   }
+
+   .intro-universe .intro-kicker {
+      font-size: 10px;
+      letter-spacing: 2px;
+   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   .intro-universe .intro-explore {
+      transition: none;
+   }
+}
+
+.intro-universe .gal {
+   width: min(240px, 60vw);
+   height: 130px;
+   margin: 0 auto 12px;
+   flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+   .intro-universe .gal {
+      width: min(180px, 55vw);
+      height: 100px;
+      margin-bottom: 8px;
+   }
+}
+
+.intro-star-emblem {
+   position: relative;
+   width: 110px;
+   height: 76px;
+   margin: 0 auto 30px;
+   flex-shrink: 0;
+   pointer-events: none;
+   background: radial-gradient(
+      ellipse at center,
+      rgba(183, 125, 255, 0.3),
+      transparent 68%
+   );
+}
+
+.intro-star-emblem .emblem-main {
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   color: #ffe1a0;
+   font-size: 54px;
+   line-height: 1;
+   text-shadow:
+      0 0 12px #ffd58099,
+      0 0 28px #b77dff99;
+}
+
+.intro-star-emblem .emblem-small {
+   position: absolute;
+   color: #e2c6ff;
+   line-height: 1;
+   text-shadow: 0 0 10px #c084fc;
+   animation: emblemTwinkle 2.5s ease-in-out infinite alternate;
+}
+
+.intro-star-emblem .emblem-left {
+   top: 12px;
+   left: 9px;
+   font-size: 20px;
+}
+
+.intro-star-emblem .emblem-right {
+   top: 20px;
+   right: 8px;
+   font-size: 13px;
+   animation-delay: -1s;
+}
+
+.intro-star-emblem .emblem-bottom {
+   bottom: 4px;
+   right: 22px;
+   font-size: 11px;
+   animation-delay: -1.8s;
+}
+
+@keyframes emblemTwinkle {
+   from { opacity: 0.45; }
+   to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   .intro-star-emblem .emblem-small {
+      animation: none;
+   }
+}
+
+.chapter-fx-card .chapter-label,
+.chapter-fx-card .pill {
+   display: inline-flex;
+   align-items: center;
+   gap: 8px;
+   width: fit-content;
+   padding: 7px 15px;
+   border: 1px solid rgba(214, 188, 255, 0.35);
+   border-radius: 999px;
+   background: rgba(128, 91, 192, 0.14);
+   color: #e4d4ff;
+   font-size: 0.75rem;
+   font-weight: 600;
+   letter-spacing: 0.16em;
+   text-transform: uppercase;
+}
+
+.chapter-fx-card .chapter-label span {
+   color: #ffd58f;
+   text-shadow: 0 0 8px rgba(255, 213, 143, 0.5);
+}
+
+.chapter-fx-card h2,
+.chapter-fx-card .q {
+   color: #f5e9ff;
+   background: linear-gradient(
+      110deg,
+      #ffffff 5%,
+      #d8c0ff 45%,
+      #ffdaa5 90%
+   );
+   -webkit-background-clip: text;
+   background-clip: text;
+   -webkit-text-fill-color: transparent;
+   filter: drop-shadow(0 2px 10px rgba(173, 126, 255, 0.22));
+   letter-spacing: -0.025em;
+   line-height: 1.15;
+}
+
+.chapter-fx-card p,
+.chapter-fx-card li {
+   color: #e5ddf2;
+   line-height: 1.75;
+   text-shadow: 0 1px 5px rgba(20, 10, 40, 0.5);
+}
+
+.chapter-fx-card .sig,
+.chapter-fx-card .lt b {
+   color: #ffdaa5;
+   text-shadow: 0 0 12px rgba(255, 196, 120, 0.25);
+}
+
+.chapter-fx-card .chapter-label,
+.chapter-fx-card .pill {
+   animation: chapterTextIn 500ms ease-out both;
+}
+
+.chapter-fx-card h2,
+.chapter-fx-card .q {
+   animation: chapterTextIn 650ms 100ms ease-out both;
+}
+
+.chapter-fx-card p,
+.chapter-fx-card .sig {
+   animation: chapterTextIn 650ms 200ms ease-out both;
+}
+
+@keyframes chapterTextIn {
+   from {
+      opacity: 0;
+      translate: 0 10px;
+   }
+   to {
+      opacity: 1;
+      translate: 0 0;
+   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   .chapter-fx-card .chapter-label,
+   .chapter-fx-card .pill,
+   .chapter-fx-card h2,
+   .chapter-fx-card .q,
+   .chapter-fx-card p,
+   .chapter-fx-card .sig {
+      animation: none;
+   }
+}
+
+.birthday-intro-page .intro-invitation {
+   animation: invitationEnter 850ms cubic-bezier(.2, .7, .2, 1) both;
+}
+
+.birthday-intro-page .intro-emblem {
+   position: relative;
+   display: grid;
+   place-items: center;
+   width: 72px;
+   height: 72px;
+   margin: 0 auto 18px;
+   color: #ffdaa5;
+   font-size: 38px;
+}
+
+.birthday-intro-page .intro-emblem-ring {
+   position: absolute;
+   inset: 4px;
+   border: 1px solid rgba(216, 192, 255, .35);
+   border-radius: 50%;
+   animation: introOrbit 9s linear infinite;
+}
+
+.birthday-intro-page .intro-emblem-ring::after {
+   content: '';
+   position: absolute;
+   top: 3px;
+   left: 12px;
+   width: 6px;
+   height: 6px;
+   border-radius: 50%;
+   background: #ffdaa5;
+   box-shadow: 0 0 10px #ffdaa5;
+}
+
+.birthday-intro-page .intro-emblem-star {
+   text-shadow: 0 0 18px rgba(255, 218, 165, .65);
+   animation: introStarGlow 3s ease-in-out infinite;
+}
+
+.birthday-intro-page .birthday-eyebrow {
+   color: #dfccff;
+   letter-spacing: .2em;
+   animation: introTextEnter 650ms 150ms both;
+}
+
+.birthday-intro-page h1 {
+   animation: introTextEnter 700ms 250ms both;
+}
+
+.birthday-intro-page h1 span {
+   display: block;
+   color: #e5c7ff;
+   text-shadow: 0 0 22px rgba(188, 139, 255, .35);
+}
+
+.birthday-intro-page .intro-divider {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 10px;
+   color: #ffdaa5;
+   animation: introTextEnter 650ms 350ms both;
+}
+
+.birthday-intro-page .intro-divider span {
+   width: 38px;
+   height: 1px;
+   background: linear-gradient(90deg, transparent, #d8baff);
+}
+
+.birthday-intro-page .intro-divider span:last-child {
+   transform: rotate(180deg);
+}
+
+.birthday-intro-page .birthday-subtitle {
+   animation: introTextEnter 650ms 450ms both;
+}
+
+.birthday-intro-page .intro-continue {
+   position: relative;
+   overflow: hidden;
+   isolation: isolate;
+   transition: transform 180ms ease, box-shadow 180ms ease;
+   animation: introTextEnter 650ms 550ms both;
+}
+
+.birthday-intro-page .intro-continue::after {
+   content: '';
+   position: absolute;
+   inset: 0;
+   background: linear-gradient(
+      110deg,
+      transparent 30%,
+      rgba(255, 255, 255, .28) 50%,
+      transparent 70%
+   );
+   transform: translateX(-120%);
+   animation: introButtonShine 4s 1.5s ease-in-out infinite;
+   pointer-events: none;
+}
+
+.birthday-intro-page .intro-continue:active {
+   transform: scale(.95);
+}
+
+.birthday-intro-page .intro-continue:focus-visible {
+   outline: 2px solid #ffdaa5;
+   outline-offset: 4px;
+}
+
+@media (hover: hover) {
+   .birthday-intro-page .intro-continue:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 22px rgba(190, 150, 255, .45);
+   }
+}
+
+@keyframes invitationEnter {
+   from {
+      opacity: 0;
+      translate: 0 24px;
+      scale: .97;
+   }
+   to {
+      opacity: 1;
+      translate: 0 0;
+      scale: 1;
+   }
+}
+
+@keyframes introTextEnter {
+   from {
+      opacity: 0;
+      translate: 0 12px;
+   }
+   to {
+      opacity: 1;
+      translate: 0 0;
+   }
+}
+
+@keyframes introOrbit {
+   to { transform: rotate(360deg); }
+}
+
+@keyframes introStarGlow {
+   50% {
+      transform: scale(1.12);
+      text-shadow: 0 0 28px rgba(255, 218, 165, .85);
+   }
+}
+
+@keyframes introButtonShine {
+   0%, 65% { transform: translateX(-120%); }
+   90%, 100% { transform: translateX(120%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   .birthday-intro-page .intro-invitation,
+   .birthday-intro-page .intro-emblem-ring,
+   .birthday-intro-page .intro-emblem-star,
+   .birthday-intro-page .birthday-eyebrow,
+   .birthday-intro-page h1,
+   .birthday-intro-page .intro-divider,
+   .birthday-intro-page .birthday-subtitle,
+   .birthday-intro-page .intro-continue,
+   .birthday-intro-page .intro-continue::after {
+      animation: none;
+   }
+}
+
+.wish-page .wish-card {
+   animation: wish-card-in 0.9s ease-out both;
+}
+
+.wish-page .wish-content > * {
+   animation: wish-content-in 0.8s ease-out both;
+}
+
+.wish-page .wish-content > :nth-child(1) {
+   animation-delay: 0.15s;
+}
+
+.wish-page .wish-content > :nth-child(2) {
+   animation-delay: 0.25s;
+}
+
+.wish-page .wish-content > :nth-child(3) {
+   animation-delay: 0.35s;
+}
+
+.wish-page .wish-content > :nth-child(4) {
+   animation-delay: 0.45s;
+}
+
+.wish-page .wish-content > :nth-child(5) {
+   animation-delay: 0.55s;
+}
+
+.wish-page .wish-content > :last-child {
+   animation-delay: 0.65s;
+}
+
+.wish-page .wish-input {
+   width: 100%;
+   min-height: 140px;
+   padding: 16px 18px;
+   border: 1px solid rgba(192, 170, 255, 0.3);
+   border-radius: 16px;
+   background: rgba(22, 16, 48, 0.65);
+   color: #f4efff;
+   font: inherit;
+   line-height: 1.6;
+   resize: vertical;
+   outline: none;
+   transition:
+      border-color 0.3s ease,
+      box-shadow 0.3s ease,
+      background 0.3s ease;
+}
+
+.wish-page .wish-input::placeholder {
+   color: rgba(218, 207, 245, 0.55);
+}
+
+.wish-page .wish-input:focus {
+   border-color: #c4a7ff;
+   background: rgba(36, 25, 69, 0.8);
+   box-shadow:
+      0 0 0 3px rgba(183, 143, 255, 0.12),
+      0 0 22px rgba(183, 143, 255, 0.22);
+}
+
+.wish-page .birthday-button:disabled {
+   opacity: 0.5;
+   cursor: not-allowed;
+   transform: none;
+}
+
+.wish-page .wish-error {
+   color: #ffb4c5;
+   font-size: 0.85rem;
+   margin: 8px 0 0;
+}
+
+@keyframes wish-card-in {
+   from {
+      opacity: 0;
+      transform: translateY(24px) scale(0.97);
+   }
+
+   to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+   }
+}
+
+@keyframes wish-content-in {
+   from {
+      opacity: 0;
+      transform: translateY(12px);
+   }
+
+   to {
+      opacity: 1;
+      transform: translateY(0);
+   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   .wish-page .wish-card,
+   .wish-page .wish-content > * {
+      animation: none;
+   }
+}
+
+.candle-page .candle-card {
+   animation: candle-card-in 0.9s ease-out both;
+}
+
+.candle-page .candle-content > :not(.cake-scene) {
+   animation: candle-content-in 0.7s ease-out both;
+}
+
+.candle-page .candle-content h1 {
+   animation-delay: 0.15s;
+}
+
+.candle-page .candle-content .birthday-divider {
+   animation-delay: 0.25s;
+}
+
+.candle-page .candle-content .birthday-subtitle {
+   animation-delay: 0.35s;
+}
+
+.candle-page .cake-scene {
+   animation: candle-cake-in 1s ease-out both;
+}
+
+.candle-page .cake-scene.is-listening .cake-flame {
+   animation: candle-flicker 0.35s ease-in-out infinite alternate;
+}
+
+.candle-page .cake-scene.is-blown .cake-flame {
+   opacity: 0;
+   visibility: hidden;
+   animation: none;
+}
+
+.candle-page .cake-scene.is-blown .cake-smoke {
+   animation: candle-smoke-rise 1.8s ease-out both;
+}
+
+.candle-page .candle-status {
+   color: #d9c6ff;
+   font-size: 0.9rem;
+   animation: candle-status-glow 1.2s ease-in-out infinite alternate;
+}
+
+.candle-page .candle-error {
+   color: #ffb4c5;
+   font-size: 0.85rem;
+}
+
+.candle-page .candle-fallback {
+   display: block;
+   margin: 12px auto 0;
+   padding: 8px 14px;
+   border: 0;
+   background: transparent;
+   color: #cbbce9;
+   font: inherit;
+   font-size: 0.85rem;
+   cursor: pointer;
+   transition: color 0.25s ease;
+}
+
+.candle-page .candle-fallback:hover {
+   color: #fff;
+}
+
+@keyframes candle-card-in {
+   from {
+      opacity: 0;
+      transform: translateY(24px) scale(0.97);
+   }
+
+   to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+   }
+}
+
+@keyframes candle-content-in {
+   from {
+      opacity: 0;
+      transform: translateY(12px);
+   }
+
+   to {
+      opacity: 1;
+      transform: translateY(0);
+   }
+}
+
+@keyframes candle-cake-in {
+   from {
+      opacity: 0;
+      transform: translateY(18px) scale(0.9);
+   }
+
+   to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+   }
+}
+
+@keyframes candle-flicker {
+   from {
+      transform: scaleX(0.9) rotate(-5deg);
+   }
+
+   to {
+      transform: scaleX(1.1) rotate(5deg);
+   }
+}
+
+@keyframes candle-smoke-rise {
+   0% {
+      opacity: 0;
+      transform: translateY(0) scale(0.6);
+   }
+
+   20% {
+      opacity: 0.65;
+   }
+
+   100% {
+      opacity: 0;
+      transform: translateY(-35px) scale(1.6);
+   }
+}
+
+@keyframes candle-status-glow {
+   from {
+      opacity: 0.6;
+   }
+
+   to {
+      opacity: 1;
+      text-shadow: 0 0 12px rgba(192, 157, 255, 0.8);
+   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   .candle-page .candle-card,
+   .candle-page .candle-content > *,
+   .candle-page .cake-scene,
+   .candle-page .cake-flame,
+   .candle-page .cake-smoke,
+   .candle-page .candle-status {
+      animation: none !important;
+   }
+}
+
+.candle-page .candle-content h1 {
+   font-size: clamp(1.8rem, 4.5vw, 2.6rem);
+   line-height: 1.15;
+   margin: 8px 0;
+}
+
+.candle-page .candle-content .birthday-subtitle {
+   font-size: 0.95rem;
+   margin: 6px 0;
+}
+
+.candle-page .candle-content .birthday-divider {
+   margin: 8px 0;
+}
+
+.candle-page .cake-scene {
+   margin: 12px auto;
+}
+
+.candle-page .candle-content .birthday-button {
+   margin-top: 10px;
+}
+
+.celebration-page .celebration-card {
+   animation: party-card-in 0.9s ease-out both;
+}
+
+.celebration-page .celebration-content {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   gap: 8px;
+   text-align: center;
+}
+
+.celebration-page .celebration-content > * {
+   animation: party-text-in 0.7s ease-out both;
+}
+
+.celebration-page .celebration-icon {
+   animation-delay: 0.1s;
+   font-size: 2.5rem;
+   color: #fde68a;
+   text-shadow: 0 0 20px rgba(253, 230, 138, 0.65);
+}
+
+.celebration-page .party-eyebrow {
+   animation-delay: 0.2s;
+   margin: 0;
+   font-size: 0.75rem;
+   letter-spacing: 0.16em;
+}
+
+.celebration-page .celebration-content h1 {
+   animation-delay: 0.3s;
+   font-size: clamp(1.8rem, 4.5vw, 2.6rem);
+   line-height: 1.15;
+   margin: 4px 0;
+}
+
+.celebration-page .celebration-content h1 span {
+   color: #e9c5ff;
+   text-shadow: 0 0 22px rgba(199, 143, 255, 0.55);
+}
+
+.celebration-page .birthday-divider {
+   animation-delay: 0.4s;
+   margin: 4px 0;
+}
+
+.celebration-page .birthday-subtitle {
+   animation-delay: 0.5s;
+   font-size: 0.95rem;
+   line-height: 1.5;
+   margin: 4px 0;
+}
+
+.celebration-page .birthday-button {
+   animation-delay: 0.6s;
+   margin-top: 10px;
+}
+
+.celebration-page .party-replay {
+   animation-delay: 0.7s;
+   margin-top: 4px;
+   font-size: 0.8rem;
+   color: #d8c8f5;
+}
+
+.celebration-page .party-replay:disabled {
+   opacity: 1;
+   cursor: default;
+}
+
+@keyframes party-card-in {
+   from {
+      opacity: 0;
+      transform: translateY(24px) scale(0.97);
+   }
+
+   to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+   }
+}
+
+@keyframes party-text-in {
+   from {
+      opacity: 0;
+      transform: translateY(12px);
+   }
+
+   to {
+      opacity: 1;
+      transform: translateY(0);
+   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   .celebration-page .celebration-card,
+   .celebration-page .celebration-content > * {
+      animation: none;
+   }
+}
+
+.celebration-page .secret-unlocked {
+   display: grid;
+   justify-items: center;
+   gap: 6px;
+   margin: 10px 0;
+   padding: 14px;
+   border: 1px solid rgba(255, 218, 155, 0.6);
+   border-radius: 18px;
+   background: rgba(104, 61, 145, 0.35);
+   box-shadow: 0 0 22px rgba(255, 198, 120, 0.22);
+   animation: secret-panel-in 0.7s ease-out both;
+}
+
+.secret-unlocked-star {
+   color: #ffe0a1;
+   font-size: 2.5rem;
+   text-shadow: 0 0 20px #ffbd69;
+   animation: secret-star-pulse 1.2s ease-in-out infinite alternate;
+}
+
+.secret-unlocked p {
+   margin: 0;
+   font-size: 0.85rem;
+   color: #e9d5ff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+   .celebration-page .secret-unlocked,
+   .secret-unlocked-star {
+      animation: none;
+   }
+}

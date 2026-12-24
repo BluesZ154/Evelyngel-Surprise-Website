@@ -1,0 +1,319 @@
+.cake-game-page {
+   min-height: 100vh;
+   min-height: 100dvh;
+   display: grid;
+   place-items: center;
+   padding: 24px 16px;
+   color: #f8efff;
+   position: relative;
+   z-index: 2;
+}
+
+.cake-game-card {
+   width: min(100%, 480px);
+   padding: 20px;
+   border: 1px solid rgba(213, 183, 255, 0.3);
+   border-radius: 28px;
+   background: linear-gradient(155deg, #24143bea, #100d26f5);
+   box-shadow: 0 20px 65px #0005, 0 0 40px #a16aff25;
+   text-align: center;
+   animation: cake-enter 0.65s both;
+}
+
+.cake-back,
+.cake-action {
+   font: inherit;
+   cursor: pointer;
+   transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cake-back {
+   display: block;
+   padding: 8px 13px;
+   margin-bottom: 18px;
+   border: 1px solid #c9aaff55;
+   border-radius: 999px;
+   background: #a875ff15;
+   color: #e6d4ff;
+   font-size: 0.85rem;
+}
+
+.cake-action {
+   padding: 12px 23px;
+   border: 1px solid #f1dcff88;
+   border-radius: 999px;
+   background: linear-gradient(120deg, #b67cff, #ef9fc8);
+   color: #21112f;
+   font-weight: 700;
+   box-shadow: 0 0 20px #bd82ff55;
+}
+
+.cake-back:hover,
+.cake-action:hover {
+   transform: translateY(-2px);
+   box-shadow: 0 0 20px #bd82ff55;
+}
+
+.cake-back:active,
+.cake-action:active {
+   transform: scale(0.96);
+}
+
+.cake-eyebrow {
+   margin: 0 0 6px;
+   color: #d4b3ff;
+   font-size: 0.75rem;
+   letter-spacing: 0.2em;
+}
+
+.cake-game-card h1 {
+   margin: 0 0 14px;
+   font-size: clamp(1.7rem, 6vw, 2.5rem);
+   line-height: 1.15;
+}
+
+.cake-game-card h1 span {
+   color: #efb9ff;
+}
+
+.cake-stats {
+   display: flex;
+   justify-content: center;
+   gap: 8px;
+   margin-bottom: 14px;
+}
+
+.cake-stats div {
+   flex: 1;
+   padding: 8px 4px;
+   border: 1px solid #c5a2ff33;
+   border-radius: 12px;
+   background: #b58aff12;
+   color: #d8c8ee;
+   font-size: 0.8rem;
+}
+
+.cake-stats strong {
+   display: block;
+   color: #fff0c9;
+   font-size: 1rem;
+}
+
+.cake-arena {
+   position: relative;
+   isolation: isolate;
+   overflow: hidden;
+   width: min(100%, 360px);
+   height: 340px;
+   margin: auto;
+   border: 1px solid #c4a4ff55;
+   border-radius: 20px;
+   background:
+      radial-gradient(ellipse at 50% 100%, #8144b866, transparent 60%),
+      radial-gradient(circle at 20% 20%, #d6b8ff 1px, transparent 2px),
+      radial-gradient(circle at 75% 30%, #fff0c8 1px, transparent 2px),
+      linear-gradient(#100d28, #26143e);
+   background-size: auto, 63px 79px, 91px 67px, auto;
+   touch-action: manipulation;
+   user-select: none;
+}
+
+.cake-arena.can-drop {
+   cursor: pointer;
+}
+
+.cake-orbit {
+   position: absolute;
+   width: 230px;
+   height: 230px;
+   border: 1px solid #d7b7ff22;
+   border-radius: 50%;
+   pointer-events: none;
+   animation: cake-orbit 16s linear infinite;
+}
+
+.orbit-one {
+   top: -100px;
+   left: -70px;
+}
+
+.orbit-two {
+   right: -100px;
+   bottom: -80px;
+   animation-direction: reverse;
+}
+
+.cake-orbit::after {
+   content: '✦';
+   position: absolute;
+   top: 18%;
+   right: 14%;
+   color: #e6c6ff;
+}
+
+.cake-layer {
+   position: absolute;
+   height: 25px;
+   border-radius: 6px 6px 4px 4px;
+   background: linear-gradient(
+      to bottom,
+      var(--cake-color),
+      var(--cake-color) 75%,
+      #0002
+   );
+   border: 1px solid #ffffff55;
+   box-shadow: inset 0 -3px 0 #0002, 0 0 12px #e3b8ff25;
+   pointer-events: none;
+}
+
+.cake-layer.is-moving {
+   filter: drop-shadow(0 0 7px #f6ceff88);
+}
+
+.cake-icing {
+   position: absolute;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 7px;
+   border-radius: 5px 5px 45% 30%;
+   background: #fff0f5;
+}
+
+.cake-plate {
+   position: absolute;
+   bottom: 15px;
+   left: 17%;
+   width: 66%;
+   height: 11px;
+   border-radius: 50%;
+   background: linear-gradient(#fff0d3, #b98ce8);
+   box-shadow: 0 5px 15px #0006;
+}
+
+.cake-candles {
+   position: absolute;
+   bottom: 301px;
+   left: 50%;
+   transform: translateX(-50%);
+   white-space: nowrap;
+   font-size: 18px;
+}
+
+.cake-overlay {
+   position: absolute;
+   inset: 0;
+   display: grid;
+   place-items: center;
+   padding: 18px;
+   background: #100b20b8;
+   backdrop-filter: blur(3px);
+   z-index: 3;
+}
+
+.cake-overlay-content {
+   animation: cake-enter 0.45s both;
+}
+
+.cake-icon {
+   font-size: 48px;
+   animation: cake-float 2s ease-in-out infinite;
+}
+
+.cake-overlay h2 {
+   margin: 8px 0;
+   font-size: 1.65rem;
+}
+
+.cake-overlay p {
+   max-width: 260px;
+   margin: 0 auto 18px;
+   color: #e0d1f1;
+   line-height: 1.5;
+   font-size: 0.9rem;
+}
+
+.cake-hint {
+   margin: 14px 0 0;
+   color: #d5c4eb;
+   font-size: 0.85rem;
+}
+
+.cake-drop {
+   width: 100%;
+   margin-top: 12px;
+}
+
+.cake-pop {
+   position: absolute;
+   top: 10px;
+   left: 50%;
+   z-index: 2;
+   color: #ffe6ab;
+   font-weight: 800;
+   pointer-events: none;
+   animation: cake-pop 0.7s both;
+}
+
+.cake-pop.perfect {
+   color: #fff1a3;
+   text-shadow: 0 0 12px #ffcb68;
+}
+
+.cake-burst {
+   position: absolute;
+   z-index: 5;
+   pointer-events: none;
+   animation: cake-burst-life 0.6s forwards;
+}
+
+.cake-burst i {
+   position: absolute;
+   color: #ffe1a0;
+   font-style: normal;
+   text-shadow: 0 0 8px #e7aaff;
+   animation: cake-spark 0.6s ease-out forwards;
+}
+
+@keyframes cake-enter {
+   from { opacity: 0; transform: translateY(20px) scale(0.96); }
+   to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes cake-float {
+   50% { transform: translateY(-7px); }
+}
+
+@keyframes cake-orbit {
+   to { transform: rotate(360deg); }
+}
+
+@keyframes cake-pop {
+   0% { opacity: 0; transform: translate(-50%, 8px) scale(0.7); }
+   25% { opacity: 1; transform: translate(-50%, 0) scale(1.1); }
+   100% { opacity: 0; transform: translate(-50%, -15px); }
+}
+
+@keyframes cake-spark {
+   from { transform: translate(0, 0) scale(1); }
+   to { transform: translate(var(--dx), var(--dy)) scale(0.2); }
+}
+
+@keyframes cake-burst-life {
+   0%, 65% { opacity: 1; }
+   100% { opacity: 0; }
+}
+
+@media (max-width: 420px) {
+   .cake-game-page { padding: 12px; }
+   .cake-game-card { padding: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   .cake-game-card,
+   .cake-overlay-content,
+   .cake-icon,
+   .cake-orbit {
+      animation: none;
+   }
+}
