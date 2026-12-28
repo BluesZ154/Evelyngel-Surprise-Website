@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import '../src/BirthdayPages.css';
 import ChapterEffects from '../components/ChapterEffects';
+import Modal from '../components/Modal';
 
 const colors = ['#f9a8d4', '#c4b5fd', '#fde68a', '#93c5fd', '#f0abfc'];
 
@@ -23,6 +24,7 @@ const balloons = Array.from({ length: 9 }, (_, i) => ({
 function Celebration({ onContinue, onSkip }) {
    const [popped, setPopped] = useState([]);
    const [burst, setBurst] = useState(null);
+   const [showMessage, setShowMessage] = useState(true);
    const timer = useRef(null);
 
    const allBalloonsPopped = popped.length === balloons.length;
@@ -45,6 +47,33 @@ function Celebration({ onContinue, onSkip }) {
    return (
       <section className="birthday-page celebration-page">
          <ChapterEffects />
+
+         <Modal
+            isOpen={showMessage}
+            onClose={() => setShowMessage(false)}
+            closeOnOverlay={false}
+         >
+            <div className="balloon-message">
+               <div className="balloon-message-icon" aria-hidden="true">
+                  🎈
+               </div>
+
+               <h2>Pop the Balloons!</h2>
+
+               <p>
+                  Pop all the balloons to unlock your next adventure.
+                  A surprise awaits!
+               </p>
+               
+               <button
+                  type="button"
+                  className="birthday-button"
+                  onClick={() => setShowMessage(false)}
+               >
+                  Start ✦
+               </button>
+            </div>
+         </Modal>
 
          <div className="celebration-confetti" aria-hidden="true">
             {confetti.map((piece, i) => (

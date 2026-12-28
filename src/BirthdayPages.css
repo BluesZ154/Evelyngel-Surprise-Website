@@ -1732,3 +1732,25 @@
       animation: none;
    }
 }
+
+.balloon-message {
+   text-align: center;
+   padding: 16px;
+   color: #30243d;
+}
+
+.balloon-message-icon {
+   font-size: 48px;
+   margin-bottom: 12px;
+}
+
+.balloon-message h2 {
+   margin: 0 0 12px;
+   font-size: clamp(24px, 5vw, 32px);
+}
+
+.balloon-message p {
+   margin: 0 0 20px;
+   font-size: 16px;
+   line-height: 1.6;
+}
